@@ -1,0 +1,73 @@
+.amenities-page {
+  padding-top: 120px; /* Offset for navbar */
+  min-height: calc(100vh - 300px);
+}
+
+.amenities-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  margin-top: 40px;
+}
+
+.amenity-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.amenity-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.amenity-image {
+  flex: 1;
+}
+
+.amenity-info {
+  flex: 1;
+  padding: 40px;
+}
+
+.amenity-info h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--accent-primary);
+}
+
+.amenity-info p {
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+  font-size: 1.1rem;
+}
+
+.amenity-features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.amenity-features li {
+  position: relative;
+  padding-left: 24px;
+  color: var(--text-primary);
+}
+
+.amenity-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent-primary);
+  font-weight: bold;
+}
+
+@media (max-width: 900px) {
+  .amenity-row, 
+  .amenity-row.reverse {
+    flex-direction: column;
+  }
+  
+  .amenity-info {
+    padding: 30px 20px;
+  }
+}
